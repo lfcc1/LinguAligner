@@ -9,12 +9,6 @@ Natural Language Processing (NLP) research remains heavily centered on English, 
 
 ## 🚀 Features
 
-- 🌐 **Translation Module**:  
-  Supports external translation services:  
-  - Google Translate  
-  - Microsoft Translator  
-  - DeepL  
-
 - 🧠 **Annotation Alignment Module**:  
   Implements multiple techniques:  
   - **Exact / Fuzzy Matching**: Levenshtein, Gestalt  
@@ -22,6 +16,11 @@ Natural Language Processing (NLP) research remains heavily centered on English, 
   - **Pre-compiled Translation Dictionaries** via Microsoft Lookup API  
   - **Multilingual Contextual Embeddings** using [BERT-multilingual](https://huggingface.co/bert-base-multilingual-uncased)  
 
+- 🌐 **Translation Module**:  
+  Supports external translation services:  
+  - Google Translate  
+  - Microsoft Translator  
+  - DeepL  
 The pipeline operates sequentially, meaning that annotations aligned by earlier methods are not addressed by subsequent pipeline elements. According to our experiments, the list above corresponds to the best order sequence.
 
 ## 📦 Installation
